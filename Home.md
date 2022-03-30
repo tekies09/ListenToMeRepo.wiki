@@ -29,7 +29,7 @@
 | Schedule 🗓 | [Schedule - notion](https://www.notion.so/2dend/Schedule-4e6c94d6eb614dc38e28e5fd5b829ac7) | 
 | JIRA🖼️ | [SSAFY-JIRA](https://jira.ssafy.com/secure/RapidB12oard.jspa?rapidView=11053&projectKey=S06ssa5&view=pl) | 
 | GitLab🌟 | [SSAFY-GitLab](https://lab.ssafy.com/s/S06sa12Afdsf05) | 
-| Jenkins🤖 | SSAFY-Jenkins](http://baqwea.p.ssafy.io:9090/) | 
+| Jenkins🤖 | [SSAFY-Jenkins](http://baqwea.p.ssafy.io:9090/) | 
 
 
 
